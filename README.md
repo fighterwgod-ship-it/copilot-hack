@@ -21,3 +21,7 @@ You can find the list of maintainers in [CODEOWNERS](./.github/CODEOWNERS)
 ## Support
 
 This project is provided as-is, and may be updated over time. If you have questions, please [open an issue](/issues/new).
+
+## Local database setup
+
+Before opening the dev container, copy .devcontainer/.env.example to .devcontainer/.env and set a unique POSTGRES_PASSWORD. Never reuse the previous demo password. Update existing database credentials separately. The workspace mount is limited to this checkout.
